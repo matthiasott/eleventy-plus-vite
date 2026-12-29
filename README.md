@@ -9,7 +9,7 @@ A clean and fast Eleventy Starter Project with Vite.
 * Eleventy Dev Server with live reload
 * Vite v8
 * Vite as Middleware in Eleventy Dev Server (uses [eleventy-plugin-vite](https://github.com/11ty/eleventy-plugin-vite/))
-* Eleventy build output is post-processed by [Vite](https://vitejs.dev) (with Rollup)
+* Eleventy build output is post-processed by [Vite](https://vitejs.dev) (with Rolldown)
 * CSS/Sass post-processing with PostCSS incl. [Autoprefixer](https://github.com/postcss/autoprefixer) and cssnano
 * Uses [my own opinionated CSS/Sass structure](https://matthiasott.com/notes/how-i-structure-my-css)
 * Critical CSS, generated and inlined via [rollup-plugin-critical](https://github.com/nystudio107/rollup-plugin-critical). The main CSS file is then loaded asynchronously with [Scott Jehl’s `media` loading strategy](https://www.filamentgroup.com/lab/load-css-simpler/) (adds `media="print"` and swaps to `media="all"` once loaded)
@@ -22,6 +22,8 @@ A clean and fast Eleventy Starter Project with Vite.
 * Four Hundos Lighthouse score 💯💯💯💯
 
 ## Getting started
+
+Requires Node.js 22.22.3+, 24.15+ or 26+ (see `.nvmrc`).
 
 Start by [generating a new repository based on this project](https://github.com/matthiasott/eleventy-plus-vite/generate).
 
